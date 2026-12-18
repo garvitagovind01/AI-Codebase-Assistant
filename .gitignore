@@ -1,8 +1,10 @@
 # Python
 __pycache__/
 *.pyc
+.venv/
 venv/
 .env
+backend/.env
 
 # Node
 node_modules/
@@ -17,3 +19,6 @@ dist/
 # System
 .DS_Store
 Thumbs.db
+
+backend/chroma_db/
+backend/data/code_chunks.json
